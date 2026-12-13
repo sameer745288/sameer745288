@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<rect width="512" height="512" fill="#101114"/>
+<circle cx="256" cy="256" r="222" fill="none" stroke="#303238" stroke-width="2"/>
+<path d="M98 151V110H143 M369 110H414V151 M98 361V402H143 M369 402H414V361" stroke="#53555c" stroke-width="4" fill="none"/>
+<g font-family="DejaVu Sans Mono,monospace" text-anchor="middle">
+<text x="256" y="199" fill="#a0a2a9" font-size="45" font-weight="bold" letter-spacing="-2">dev</text>
+<text x="243" y="309" fill="#f5f5f5" font-size="114" font-weight="bold" letter-spacing="-5">SAM</text><rect x="351" y="289" width="20" height="20" rx="1" fill="#ff484d"/>
+<path d="M230 346H282" stroke="#ff484d" stroke-width="5"/>
+</g></svg>
