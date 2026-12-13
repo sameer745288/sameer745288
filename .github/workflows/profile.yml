@@ -1,0 +1,36 @@
+name: Refresh dev SAM profile
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * *'
+  push:
+    paths:
+      - '.github/workflows/profile.yml'
+      - 'scripts/profile_stats.py'
+permissions:
+  contents: write
+concurrency:
+  group: dev-sam-profile
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate public statistics
+        run: python3 scripts/profile_stats.py
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/generated/snake.svg?color_snake=%23ff484d&color_dots=%2323262b,%234b2229,%237b3038,%23ba3945,%23ff484d
+      - name: Publish generated artwork
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/generated/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Refresh profile activity artwork"
+          git push
