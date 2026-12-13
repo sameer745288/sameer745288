@@ -33,4 +33,12 @@ Android platform integration, Java backend development and data structures.
 
 [Public repositories](https://github.com/sameer745288?tab=repositories) · [Contribution activity](https://github.com/sameer745288#contribution-activity)
 
+### `05` / Activity dashboard
+
+<img src="./assets/generated/stats.svg" alt="Public GitHub statistics and language breakdown — generated daily" width="100%" />
+
+<img src="./assets/generated/snake.svg" alt="Animated GitHub contribution snake — generated daily" width="100%" />
+
+<sub>Public data only · Updated daily by [GitHub Actions](https://github.com/sameer745288/sameer745288/actions) · Language usage is not a measure of proficiency.</sub>
+
 <p align="center"><sub>dev SAM &nbsp; / &nbsp; BUILD. LEARN. ITERATE.</sub></p>
