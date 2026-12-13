@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+  <title id="title">dev SAM. — Sameer Saifi</title>
+  <desc id="desc">Carbon black developer banner with a white wordmark and red terminal cursor.</desc>
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#303238"/></pattern>
+    <linearGradient id="fade" x1="0" x2="1"><stop stop-color="#151619"/><stop offset="1" stop-color="#101114"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="998" height="298" rx="15" fill="url(#fade)" stroke="#34353a" stroke-width="2"/>
+  <rect x="2" y="2" width="996" height="296" rx="15" fill="url(#dots)" opacity="0.5"/>
+  <g font-family="DejaVu Sans Mono,monospace">
+    <circle cx="35" cy="31" r="4" fill="#ff484d"/><text x="48" y="36" fill="#b5b6bc" font-size="12" letter-spacing="1">PROFILE / DEV_SAM</text>
+    <text x="966" y="36" text-anchor="end" fill="#8d9098" font-size="12" letter-spacing="1">01 — IDENTITY</text>
+    <path d="M34 53H966" stroke="#34353a"/>
+    <text x="332" y="145" font-size="78" font-weight="700" fill="#a0a2a9">dev</text>
+    <text x="504" y="145" font-size="78" font-weight="700" fill="#f5f5f5">SAM</text>
+    <rect x="654" y="132" width="13" height="13" rx="1" fill="#ff484d"/>
+    <text x="500" y="181" text-anchor="middle" fill="#b5b6bc" font-size="15" letter-spacing="6">SAMEER SAIFI</text>
+    <path d="M470 200H530" stroke="#ff484d" stroke-width="2"/>
+    <text x="500" y="226" text-anchor="middle" fill="#f2f2f3" font-size="17" letter-spacing="1">BEYOND THE INTERFACE.</text>
+    <path d="M34 250H966" stroke="#34353a"/>
+    <text x="35" y="274" fill="#a0a2a9" font-size="12">BACKEND / SYSTEMS / ANDROID / LINUX</text>
+    <text x="949" y="274" text-anchor="end" fill="#a0a2a9" font-size="12">BUILD. LEARN. ITERATE.</text>
+    <rect x="956" y="262" width="9" height="14" rx="1" fill="#ff484d"><animate attributeName="opacity" values="1;1;0.15;0.15;1" keyTimes="0;0.45;0.5;0.95;1" dur="1.8s" repeatCount="indefinite"/></rect>
+  </g>
+</svg>
