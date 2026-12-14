@@ -1,8 +1,7 @@
 <p align="center">
-  <img src="./assets/sam-coding.webp" width="220" alt="SAM coding in his cream S hoodie and blue glasses" />
+  <img src="./assets/hero.webp" width="100%" alt="Welcome to SAM's Playground — Developer, Student, Builder" />
 </p>
-<h1 align="center">Hey, I'm Sameer — dev SAM.</h1>
-<p align="center">Systems, software &amp; design.</p>
+
 <p align="center">
   <a href="https://github.com/sameer745288?tab=repositories"><img src="./assets/explore-work.svg" width="160" alt="Explore my work" /></a>
   &nbsp;
