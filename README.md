@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sameer745288?tab=repositories"><img src="./assets/explore-work.svg" width="160" alt="Explore my work" /></a>
+  <a href="https://github.com/sameer745288?tab=repositories"><img src="./assets/explore-work.svg" width="190" alt="Explore my work" /></a>
   &nbsp;
-  <a href="https://github.com/sameer745288#contribution-activity"><img src="./assets/github-activity.svg" width="160" alt="GitHub activity" /></a>
+  <a href="https://github.com/sameer745288#contribution-activity"><img src="./assets/github-activity.svg" width="190" alt="GitHub activity" /></a>
 </p>
 
 I'm an MCA student who enjoys building software, exploring Android and Linux, and understanding the systems underneath the interface. I care about clean code and thoughtful design.
