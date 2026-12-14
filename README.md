@@ -8,7 +8,17 @@
   <a href="https://github.com/sameer745288#contribution-activity"><img src="./assets/github-activity-v2.svg" width="190" alt="GitHub activity" /></a>
 </p>
 
-I'm an MCA student who enjoys building software, exploring Android and Linux, and understanding the systems underneath the interface. I care about clean code and thoughtful design.
+## Who am I?
+
+<img align="right" src="./assets/sam-coding.webp" width="190" alt="SAM coding at his laptop in his signature cream hoodie and blue glasses" />
+
+Hey, I'm **Sameer Saifi (dev SAM)**, an MCA student and aspiring backend and systems developer. I enjoy understanding how software works beneath the interface, experimenting with Android and Linux, and turning ideas into useful projects.
+
+- **Building:** Software, Android integrations and developer tools.
+- **Learning:** Java backend development, data structures and algorithms.
+- **Exploring:** Linux, operating systems and the world of open source.
+
+I believe in clean code, thoughtful design and learning by building.
 
 ### What I'm working with
 
