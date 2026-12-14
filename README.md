@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.webp" width="100%" alt="Welcome to SAM's Playground — Developer, Student, Builder" />
+  <img src="./assets/hero-hq.webp" width="100%" alt="Welcome to SAM's Playground — Developer, Student, Builder" />
 </p>
 
 <p align="center">
