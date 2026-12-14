@@ -24,39 +24,35 @@ def esc(value):
 
 def render(profile, repos, languages, updated):
     original = [r for r in repos if not r["fork"] and r["name"] != USER]
-    counts = [
-        ("PUBLIC REPOS", len(repos)),
-        ("NON-FORK PROJECTS", len(original)),
-        ("STARS RECEIVED", sum(r["stargazers_count"] for r in original)),
-        ("FOLLOWERS", profile["followers"]),
-    ]
-    parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="325" viewBox="0 0 1000 325" role="img" aria-label="Public GitHub metrics and repository language composition">',
-             '<rect x="1" y="1" width="998" height="323" rx="15" fill="#101114" stroke="#34353a" stroke-width="2"/>',
-             '<g font-family="DejaVu Sans Mono,monospace">',
-             '<circle cx="27" cy="26" r="4" fill="#ff484d"/><text x="40" y="30" font-size="14" fill="#b5b6bc">PUBLIC GITHUB METRICS</text>',
-             f'<text x="973" y="30" text-anchor="end" font-size="12" fill="#b5b6bc">UTC {esc(updated)}</text>']
+    counts = [("Public repos", len(repos)), ("Non-fork projects", len(original)),
+              ("Stars on non-forks", sum(r["stargazers_count"] for r in original)),
+              ("Followers", profile["followers"])]
+    style = """<style>.bg{fill:#fdf9ed;stroke:#ddd8cb}.card{fill:#fffdf8;stroke:#414343}.text{fill:#161718}.muted{fill:#373d3e}.track{fill:#e8e4d9}@media(prefers-color-scheme:dark){.bg{fill:#1c1e20;stroke:#474946}.card{fill:#282c2d;stroke:#737878}.text{fill:#f5f3e9}.muted{fill:#c9c7be}.track{fill:#414748}}</style>"""
+    parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="600" height="510" viewBox="0 0 600 510" role="img" aria-label="Public GitHub activity and language composition">', style,
+             '<rect x="1" y="1" width="598" height="508" rx="20" class="bg"/>',
+             '<g font-family="Nunito Sans, Trebuchet MS, Arial, sans-serif">',
+             '<circle cx="27" cy="31" r="7" fill="#57bec3"/><text x="43" y="38" font-size="25" font-weight="800" class="text">A little progress every day.</text>']
     for i, (label, val) in enumerate(counts):
-        x = 22 + i * 241
-        parts.append(f'<rect x="{x}" y="48" width="232" height="83" rx="8" fill="#191b1f" stroke="#34353a"/><text x="{x+15}" y="71" font-size="12" fill="#b5b6bc">{esc(label)}</text><text x="{x+15}" y="112" font-size="31" font-weight="bold" fill="#f5f5f5">{val}</text>')
-    parts.append('<text x="24" y="157" font-size="13" fill="#b5b6bc">LANGUAGES / PUBLIC NON-FORK PROJECTS</text>')
+        x, y = 18 + (i % 2) * 286, 56 + (i // 2) * 91
+        parts.append(f'<rect x="{x}" y="{y}" width="278" height="83" rx="13" class="card"/><text x="{x+15}" y="{y+25}" font-size="20" class="muted">{esc(label)}</text><text x="{x+15}" y="{y+65}" font-size="38" font-weight="800" class="text">{val}</text>')
+    parts.append('<text x="20" y="266" font-size="24" font-weight="800" class="text">Languages in my public projects</text>')
     total = sum(languages.values())
     top = languages.most_common(5)
     other = total - sum(v for _, v in top)
     if other:
         top.append(("Other", other))
-    colors = ["#ff484d","#d3d4d8","#9da0aa","#727681","#555964","#383c44"]
+    colors = ["#57bec3", "#ffe6a6", "#8caf9b", "#b39cc9", "#e3ad8b", "#8c969e"]
     if total:
-        pos = 24.0
+        pos = 20.0
         for i, (label, value) in enumerate(top):
-            width = 952 * value / total
-            parts.append(f'<rect x="{pos:.2f}" y="171" width="{width:.2f}" height="13" fill="{colors[i]}"/>')
+            width = 560 * value / total
+            parts.append(f'<rect x="{pos:.2f}" y="285" width="{width:.2f}" height="16" fill="{colors[i]}"/>')
             pos += width
-            x = 24 + (i % 3) * 320
-            y = 211 + (i // 3) * 31
-            parts.append(f'<circle cx="{x+5}" cy="{y-4}" r="4" fill="{colors[i]}"/><text x="{x+17}" y="{y}" font-size="13" fill="#e9eaec">{esc(label[:23])} {100*value/total:.1f}%</text>')
+            x, y = 20 + (i % 2) * 286, 333 + (i // 2) * 35
+            parts.append(f'<circle cx="{x+6}" cy="{y-6}" r="6" fill="{colors[i]}" stroke="#737878"/><text x="{x+21}" y="{y}" font-size="20" class="text">{esc(label[:17])} {100*value/total:.1f}%</text>')
     else:
-        parts.append('<text x="24" y="210" font-size="14" fill="#b5b6bc">No language data yet.</text>')
-    parts.append('<path d="M24 264H976" stroke="#34353a"/><text x="24" y="286" font-size="12" fill="#a0a2a9">Language bytes, not proficiency. Forks and this profile repo are excluded.</text><text x="24" y="305" font-size="12" fill="#a0a2a9">Data source: GitHub public REST API / refreshed daily.</text></g></svg>')
+        parts.append('<text x="20" y="333" font-size="20" class="muted">No language data yet.</text>')
+    parts.append(f'<text x="20" y="450" font-size="17" class="muted">Language bytes, not proficiency.</text><text x="20" y="474" font-size="17" class="muted">Public non-fork projects only; profile repo excluded.</text><text x="20" y="495" font-size="16" class="muted">Updated {esc(updated)} UTC</text></g></svg>')
     return "\n".join(parts)
 
 def main():
