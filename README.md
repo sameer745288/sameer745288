@@ -6,13 +6,15 @@
 
 I'm **Sameer Saifi** — aka **dev SAM**. An MCA student exploring Android platform development, Linux and backend engineering. I like understanding how software works beneath the interface.
 
-**Current focus:** Android, Linux, Java backend and DSA.
-
-**Philosophy:** Understand. Build. Iterate.
+```text
+$ whoami        dev SAM
+$ current_focus Android / Linux / Java backend / DSA
+$ philosophy    Understand. Build. Iterate.
+```
 
 ### `02` / Technical interests
 
-<img src="./assets/stack.svg" alt="Java, C++, Python, Rust, Linux, Android, Git and ADB" width="560" />
+<img src="./assets/stack.svg" alt="Java, C++, Python, Rust, Linux, Android, Git and ADB" width="100%" />
 
 ### `03` / Selected public repositories
 
