@@ -1,23 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="325" viewBox="0 0 1000 325" role="img" aria-label="Public GitHub metrics and repository language composition">
-<rect x="1" y="1" width="998" height="323" rx="15" fill="#101114" stroke="#34353a" stroke-width="2"/>
-<g font-family="DejaVu Sans Mono,monospace">
-<circle cx="27" cy="26" r="4" fill="#ff484d"/><text x="40" y="30" font-size="14" fill="#b5b6bc">PUBLIC GITHUB METRICS</text>
-<text x="973" y="30" text-anchor="end" font-size="12" fill="#b5b6bc">UTC 2026-12-13</text>
-<rect x="22" y="48" width="232" height="83" rx="8" fill="#191b1f" stroke="#34353a"/><text x="37" y="71" font-size="12" fill="#b5b6bc">PUBLIC REPOS</text><text x="37" y="112" font-size="31" font-weight="bold" fill="#f5f5f5">7</text>
-<rect x="263" y="48" width="232" height="83" rx="8" fill="#191b1f" stroke="#34353a"/><text x="278" y="71" font-size="12" fill="#b5b6bc">NON-FORK PROJECTS</text><text x="278" y="112" font-size="31" font-weight="bold" fill="#f5f5f5">4</text>
-<rect x="504" y="48" width="232" height="83" rx="8" fill="#191b1f" stroke="#34353a"/><text x="519" y="71" font-size="12" fill="#b5b6bc">STARS RECEIVED</text><text x="519" y="112" font-size="31" font-weight="bold" fill="#f5f5f5">0</text>
-<rect x="745" y="48" width="232" height="83" rx="8" fill="#191b1f" stroke="#34353a"/><text x="760" y="71" font-size="12" fill="#b5b6bc">FOLLOWERS</text><text x="760" y="112" font-size="31" font-weight="bold" fill="#f5f5f5">0</text>
-<text x="24" y="157" font-size="13" fill="#b5b6bc">LANGUAGES / PUBLIC NON-FORK PROJECTS</text>
-<rect x="24.00" y="171" width="421.73" height="13" fill="#ff484d"/>
-<circle cx="29" cy="207" r="4" fill="#ff484d"/><text x="41" y="211" font-size="13" fill="#e9eaec">Python 44.3%</text>
-<rect x="445.73" y="171" width="194.86" height="13" fill="#d3d4d8"/>
-<circle cx="349" cy="207" r="4" fill="#d3d4d8"/><text x="361" y="211" font-size="13" fill="#e9eaec">Makefile 20.5%</text>
-<rect x="640.58" y="171" width="188.62" height="13" fill="#9da0aa"/>
-<circle cx="669" cy="207" r="4" fill="#9da0aa"/><text x="681" y="211" font-size="13" fill="#e9eaec">C++ 19.8%</text>
-<rect x="829.20" y="171" width="98.69" height="13" fill="#727681"/>
-<circle cx="29" cy="238" r="4" fill="#727681"/><text x="41" y="242" font-size="13" fill="#e9eaec">HTML 10.4%</text>
-<rect x="927.89" y="171" width="26.36" height="13" fill="#555964"/>
-<circle cx="349" cy="238" r="4" fill="#555964"/><text x="361" y="242" font-size="13" fill="#e9eaec">Java 2.8%</text>
-<rect x="954.25" y="171" width="21.75" height="13" fill="#383c44"/>
-<circle cx="669" cy="238" r="4" fill="#383c44"/><text x="681" y="242" font-size="13" fill="#e9eaec">Other 2.3%</text>
-<path d="M24 264H976" stroke="#34353a"/><text x="24" y="286" font-size="12" fill="#a0a2a9">Language bytes, not proficiency. Forks and this profile repo are excluded.</text><text x="24" y="305" font-size="12" fill="#a0a2a9">Data source: GitHub public REST API / refreshed daily.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="510" viewBox="0 0 600 510" role="img" aria-label="Public GitHub activity and language composition">
+<style>.bg{fill:#fdf9ed;stroke:#ddd8cb}.card{fill:#fffdf8;stroke:#414343}.text{fill:#161718}.muted{fill:#373d3e}.track{fill:#e8e4d9}@media(prefers-color-scheme:dark){.bg{fill:#1c1e20;stroke:#474946}.card{fill:#282c2d;stroke:#737878}.text{fill:#f5f3e9}.muted{fill:#c9c7be}.track{fill:#414748}}</style>
+<rect x="1" y="1" width="598" height="508" rx="20" class="bg"/>
+<g font-family="Nunito Sans, Trebuchet MS, Arial, sans-serif">
+<circle cx="27" cy="31" r="7" fill="#57bec3"/><text x="43" y="38" font-size="25" font-weight="800" class="text">A little progress every day.</text>
+<rect x="18" y="56" width="278" height="83" rx="13" class="card"/><text x="33" y="81" font-size="20" class="muted">Public repos</text><text x="33" y="121" font-size="38" font-weight="800" class="text">7</text>
+<rect x="304" y="56" width="278" height="83" rx="13" class="card"/><text x="319" y="81" font-size="20" class="muted">Non-fork projects</text><text x="319" y="121" font-size="38" font-weight="800" class="text">4</text>
+<rect x="18" y="147" width="278" height="83" rx="13" class="card"/><text x="33" y="172" font-size="20" class="muted">Stars on non-forks</text><text x="33" y="212" font-size="38" font-weight="800" class="text">0</text>
+<rect x="304" y="147" width="278" height="83" rx="13" class="card"/><text x="319" y="172" font-size="20" class="muted">Followers</text><text x="319" y="212" font-size="38" font-weight="800" class="text">0</text>
+<text x="20" y="266" font-size="24" font-weight="800" class="text">Languages in my public projects</text>
+<rect x="20.00" y="285" width="248.08" height="16" fill="#57bec3"/>
+<circle cx="26" cy="327" r="6" fill="#57bec3" stroke="#737878"/><text x="41" y="333" font-size="20" class="text">Python 44.3%</text>
+<rect x="268.08" y="285" width="114.62" height="16" fill="#ffe6a6"/>
+<circle cx="312" cy="327" r="6" fill="#ffe6a6" stroke="#737878"/><text x="327" y="333" font-size="20" class="text">Makefile 20.5%</text>
+<rect x="382.70" y="285" width="110.95" height="16" fill="#8caf9b"/>
+<circle cx="26" cy="362" r="6" fill="#8caf9b" stroke="#737878"/><text x="41" y="368" font-size="20" class="text">C++ 19.8%</text>
+<rect x="493.65" y="285" width="58.05" height="16" fill="#b39cc9"/>
+<circle cx="312" cy="362" r="6" fill="#b39cc9" stroke="#737878"/><text x="327" y="368" font-size="20" class="text">HTML 10.4%</text>
+<rect x="551.70" y="285" width="15.50" height="16" fill="#e3ad8b"/>
+<circle cx="26" cy="397" r="6" fill="#e3ad8b" stroke="#737878"/><text x="41" y="403" font-size="20" class="text">Java 2.8%</text>
+<rect x="567.20" y="285" width="12.80" height="16" fill="#8c969e"/>
+<circle cx="312" cy="397" r="6" fill="#8c969e" stroke="#737878"/><text x="327" y="403" font-size="20" class="text">Other 2.3%</text>
+<text x="20" y="450" font-size="17" class="muted">Language bytes, not proficiency.</text><text x="20" y="474" font-size="17" class="muted">Public non-fork projects only; profile repo excluded.</text><text x="20" y="495" font-size="16" class="muted">Updated 2026-12-14 UTC</text></g></svg>
