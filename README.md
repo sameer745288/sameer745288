@@ -26,11 +26,12 @@ I believe in clean code, thoughtful design and learning by building.
 
 ### Selected work
 
-**[Nothing Camera](https://github.com/sameer745288/android_vendor_nothing_camera)** — vendor integration for the Nothing Phone (3a) and (3a) Pro.
-
-**[BiTGApps integration](https://github.com/sameer745288/android_vendor_bitgapps)** — unofficial ARM64 Android build-time integration tooling.
-
-**Realme GT Neo 3** — [device tree](https://github.com/sameer745288/android_device_realme_lisaa) and [kernel source](https://github.com/sameer745288/android_kernel_lisaa-kernel) (forks).
+<p align="center">
+  <a href="https://github.com/sameer745288/android_vendor_nothing_camera"><img src="./assets/project-nothing-camera.svg" width="440" alt="Nothing Camera vendor integration" /></a><br />
+  <a href="https://github.com/sameer745288/android_vendor_bitgapps"><img src="./assets/project-bitgapps.svg" width="440" alt="BiTGApps ARM64 integration" /></a><br />
+  <a href="https://github.com/sameer745288/android_device_realme_lisaa"><img src="./assets/project-realme-device.svg" width="440" alt="Realme GT Neo 3 device tree (fork)" /></a><br />
+  <a href="https://github.com/sameer745288/android_kernel_lisaa-kernel"><img src="./assets/project-realme-kernel.svg" width="440" alt="Realme kernel source (fork)" /></a><br />
+</p>
 
 ### A little progress every day
 
