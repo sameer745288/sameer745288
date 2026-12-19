@@ -3,7 +3,7 @@
 <rect x="1" y="1" width="598" height="508" rx="20" class="bg"/>
 <g font-family="Nunito Sans, Trebuchet MS, Arial, sans-serif">
 <circle cx="27" cy="31" r="7" fill="#57bec3"/><text x="43" y="38" font-size="25" font-weight="800" class="text">A little progress every day.</text>
-<rect x="18" y="56" width="278" height="83" rx="13" class="card"/><text x="33" y="81" font-size="20" class="muted">Public repos</text><text x="33" y="121" font-size="38" font-weight="800" class="text">7</text>
+<rect x="18" y="56" width="278" height="83" rx="13" class="card"/><text x="33" y="81" font-size="20" class="muted">Public repos</text><text x="33" y="121" font-size="38" font-weight="800" class="text">10</text>
 <rect x="304" y="56" width="278" height="83" rx="13" class="card"/><text x="319" y="81" font-size="20" class="muted">Non-fork projects</text><text x="319" y="121" font-size="38" font-weight="800" class="text">4</text>
 <rect x="18" y="147" width="278" height="83" rx="13" class="card"/><text x="33" y="172" font-size="20" class="muted">Stars on non-forks</text><text x="33" y="212" font-size="38" font-weight="800" class="text">0</text>
 <rect x="304" y="147" width="278" height="83" rx="13" class="card"/><text x="319" y="172" font-size="20" class="muted">Followers</text><text x="319" y="212" font-size="38" font-weight="800" class="text">0</text>
@@ -20,4 +20,4 @@
 <circle cx="26" cy="397" r="6" fill="#e3ad8b" stroke="#737878"/><text x="41" y="403" font-size="20" class="text">Java 2.8%</text>
 <rect x="567.20" y="285" width="12.80" height="16" fill="#8c969e"/>
 <circle cx="312" cy="397" r="6" fill="#8c969e" stroke="#737878"/><text x="327" y="403" font-size="20" class="text">Other 2.3%</text>
-<text x="20" y="450" font-size="17" class="muted">Language bytes, not proficiency.</text><text x="20" y="474" font-size="17" class="muted">Public non-fork projects only; profile repo excluded.</text><text x="20" y="495" font-size="16" class="muted">Updated 2026-12-18 UTC</text></g></svg>
+<text x="20" y="450" font-size="17" class="muted">Language bytes, not proficiency.</text><text x="20" y="474" font-size="17" class="muted">Public non-fork projects only; profile repo excluded.</text><text x="20" y="495" font-size="16" class="muted">Updated 2026-12-19 UTC</text></g></svg>
