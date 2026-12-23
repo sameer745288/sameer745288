@@ -5,19 +5,19 @@
 <circle cx="27" cy="31" r="7" fill="#57bec3"/><text x="43" y="38" font-size="25" font-weight="800" class="text">A little progress every day.</text>
 <rect x="18" y="56" width="278" height="83" rx="13" class="card"/><text x="33" y="81" font-size="20" class="muted">Public repos</text><text x="33" y="121" font-size="38" font-weight="800" class="text">18</text>
 <rect x="304" y="56" width="278" height="83" rx="13" class="card"/><text x="319" y="81" font-size="20" class="muted">Non-fork projects</text><text x="319" y="121" font-size="38" font-weight="800" class="text">11</text>
-<rect x="18" y="147" width="278" height="83" rx="13" class="card"/><text x="33" y="172" font-size="20" class="muted">Stars on non-forks</text><text x="33" y="212" font-size="38" font-weight="800" class="text">6</text>
-<rect x="304" y="147" width="278" height="83" rx="13" class="card"/><text x="319" y="172" font-size="20" class="muted">Followers</text><text x="319" y="212" font-size="38" font-weight="800" class="text">1</text>
+<rect x="18" y="147" width="278" height="83" rx="13" class="card"/><text x="33" y="172" font-size="20" class="muted">Stars on non-forks</text><text x="33" y="212" font-size="38" font-weight="800" class="text">8</text>
+<rect x="304" y="147" width="278" height="83" rx="13" class="card"/><text x="319" y="172" font-size="20" class="muted">Followers</text><text x="319" y="212" font-size="38" font-weight="800" class="text">4</text>
 <text x="20" y="266" font-size="24" font-weight="800" class="text">Languages in my public projects</text>
-<rect x="20.00" y="285" width="422.15" height="16" fill="#57bec3"/>
-<circle cx="26" cy="327" r="6" fill="#57bec3" stroke="#737878"/><text x="41" y="333" font-size="20" class="text">Kotlin 75.4%</text>
-<rect x="442.15" y="285" width="36.79" height="16" fill="#ffe6a6"/>
+<rect x="20.00" y="285" width="427.05" height="16" fill="#57bec3"/>
+<circle cx="26" cy="327" r="6" fill="#57bec3" stroke="#737878"/><text x="41" y="333" font-size="20" class="text">Kotlin 76.3%</text>
+<rect x="447.05" y="285" width="37.22" height="16" fill="#ffe6a6"/>
 <circle cx="312" cy="327" r="6" fill="#ffe6a6" stroke="#737878"/><text x="327" y="333" font-size="20" class="text">C++ 6.6%</text>
-<rect x="478.94" y="285" width="28.32" height="16" fill="#8caf9b"/>
+<rect x="484.27" y="285" width="28.65" height="16" fill="#8caf9b"/>
 <circle cx="26" cy="362" r="6" fill="#8caf9b" stroke="#737878"/><text x="41" y="368" font-size="20" class="text">Makefile 5.1%</text>
-<rect x="507.26" y="285" width="22.70" height="16" fill="#b39cc9"/>
+<rect x="512.92" y="285" width="22.96" height="16" fill="#b39cc9"/>
 <circle cx="312" cy="362" r="6" fill="#b39cc9" stroke="#737878"/><text x="327" y="368" font-size="20" class="text">Java 4.1%</text>
-<rect x="529.96" y="285" width="19.38" height="16" fill="#e3ad8b"/>
-<circle cx="26" cy="397" r="6" fill="#e3ad8b" stroke="#737878"/><text x="41" y="403" font-size="20" class="text">CSS 3.5%</text>
-<rect x="549.34" y="285" width="30.66" height="16" fill="#8c969e"/>
+<rect x="535.88" y="285" width="13.17" height="16" fill="#e3ad8b"/>
+<circle cx="26" cy="397" r="6" fill="#e3ad8b" stroke="#737878"/><text x="41" y="403" font-size="20" class="text">TypeScript 2.4%</text>
+<rect x="549.05" y="285" width="30.95" height="16" fill="#8c969e"/>
 <circle cx="312" cy="397" r="6" fill="#8c969e" stroke="#737878"/><text x="327" y="403" font-size="20" class="text">Other 5.5%</text>
-<text x="20" y="450" font-size="17" class="muted">Language bytes, not proficiency.</text><text x="20" y="474" font-size="17" class="muted">Public non-fork projects only; profile repo excluded.</text><text x="20" y="495" font-size="16" class="muted">Updated 2026-12-21 UTC</text></g></svg>
+<text x="20" y="450" font-size="17" class="muted">Language bytes, not proficiency.</text><text x="20" y="474" font-size="17" class="muted">Public non-fork projects only; profile repo excluded.</text><text x="20" y="495" font-size="16" class="muted">Updated 2026-12-23 UTC</text></g></svg>
