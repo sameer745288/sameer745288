@@ -28,10 +28,10 @@
 
 <p><img src="./assets/theme/h-log.svg" width="100%" alt="A little progress every day" /></p>
 <p align="center">
-  <img src="./assets/generated/stats.svg" width="400" alt="Public GitHub numbers" />
+  <img src="./assets/generated/numbers.svg" width="400" alt="Public GitHub numbers" />
   <img src="./assets/generated/languages.svg" width="400" alt="Languages in my public projects" />
 </p>
-<p align="center"><img src="./assets/generated/snake.svg" width="100%" alt="Animated GitHub contributions" /></p>
+<p align="center"><img src="./assets/generated/contributions.svg" width="100%" alt="Animated GitHub contributions" /></p>
 <p align="center"><sub>Public data · <a href="https://github.com/sameer745288/sameer745288/actions">Updated daily</a> </sub></p>
 
 <p><img src="./assets/theme/footer.svg" width="100%" alt="Let's build something" /></p>

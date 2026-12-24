@@ -102,7 +102,7 @@ def main():
         if not r["fork"] and r["name"] != USER:
             languages.update(get(f"/repos/{USER}/{urllib.parse.quote(r['name'], safe='')}/languages"))
     updated = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
-    dest = pathlib.Path("assets/generated/stats.svg")
+    dest = pathlib.Path("assets/generated/numbers.svg")
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(render_numbers(profile, repos, updated), encoding="utf-8")
     dest.with_name("languages.svg").write_text(render_languages(languages), encoding="utf-8")
