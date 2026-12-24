@@ -25,7 +25,7 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            assets/generated/snake.svg?color_snake=%2357bec3&color_dots=%238a9696,%23d6efea,%2398d5d5,%2357bec3,%23259fa5
+            assets/generated/snake.svg?color_snake=%23edb73c&color_dots=%23e5dcc4,%23c2ede4,%2370d8c7,%232f8f89,%231f6c68
       - name: Publish generated artwork
         run: |
           git config user.name 'github-actions[bot]'

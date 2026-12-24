@@ -1,42 +1,37 @@
-<p align="center">
-  <img src="./assets/hero-hq.webp" width="100%" alt="Welcome to SAM's Playground — Developer, Student, Builder" />
-</p>
+<p align="center"><img src="./assets/theme/header.svg" width="100%" alt="Hi, I'm Sameer (dev SAM), a backend and systems developer and MCA student" /></p>
 
 <p align="center">
-  <a href="https://github.com/sameer745288?tab=repositories"><img src="./assets/explore-work-v2.svg" width="190" alt="Explore my work" /></a>
-  &nbsp;
-  <a href="https://github.com/sameer745288#contribution-activity"><img src="./assets/github-activity-v2.svg" width="190" alt="GitHub activity" /></a>
+  <a href="https://sameer745288.github.io"><img src="./assets/theme/b-portfolio.svg" width="160" alt="Portfolio" /></a>
+  <a href="https://t.me/devSAM_001"><img src="./assets/theme/b-telegram.svg" width="160" alt="Telegram" /></a>
+  <a href="https://github.com/sameer745288?tab=repositories"><img src="./assets/theme/b-repos.svg" width="160" alt="All repositories" /></a>
 </p>
 
-## Who am I?
+<p><img src="./assets/theme/h-now.svg" width="100%" alt="Right now" /></p>
+<p align="center">
+  <img src="./assets/theme/now-1.svg" width="200" alt="Studying: MCA first year at ABES EC, AKTU" />
+  <img src="./assets/theme/now-2.svg" width="200" alt="Designing my portfolio from scratch" />
+  <img src="./assets/theme/now-3.svg" width="200" alt="Building Android on the Nothing Phone (3a)" />
+  <img src="./assets/theme/now-4.svg" width="200" alt="Exploring Rust and Linux" />
+</p>
 
-<img align="right" src="./assets/sam-coding.webp" width="190" alt="SAM coding at his laptop in his signature cream hoodie and blue glasses" />
+<p><img src="./assets/theme/h-work.svg" width="100%" alt="Things I've built" /></p>
+<p align="center">
+  <a href="https://github.com/sameer745288/AsteroidsParts"><img src="./assets/theme/p-asteroids.svg" width="400" alt="AsteroidsParts: Glyph interface and Assist key for the Nothing Phone (3a)" /></a>
+  <a href="https://github.com/sameer745288/android_vendor_nothing_camera"><img src="./assets/theme/p-camera.svg" width="400" alt="Nothing Camera vendor integration" /></a>
+  <a href="https://github.com/sameer745288/android_device_realme_lisaa"><img src="./assets/theme/p-realme.svg" width="400" alt="Realme GT Neo 3 device tree" /></a>
+  <a href="https://github.com/sameer745288/android_vendor_bitgapps"><img src="./assets/theme/p-bitgapps.svg" width="400" alt="BiTGApps integration tooling" /></a>
+</p>
+<p align="center"><sub>Also: <a href="https://github.com/sameer745288/android_kernel_lisaa-kernel">Realme GT Neo 3 kernel source (fork)</a></sub></p>
 
-Hey, I'm **Sameer Saifi (dev SAM)**, an MCA student and aspiring backend and systems developer. I enjoy understanding how software works beneath the interface, experimenting with Android and Linux, and turning ideas into useful projects.
+<p><img src="./assets/theme/h-kit.svg" width="100%" alt="The desk drawer" /></p>
+<p><img src="./assets/theme/toolbox.svg" width="100%" alt="Java, C++, Rust, Kotlin, Python, TypeScript, Linux, Android, SELinux, adb, fastboot, React, Vite, Git" /></p>
 
-- **Building:** Software, Android integrations and developer tools.
-- **Learning:** Java backend development, data structures and algorithms.
-- **Exploring:** Linux, operating systems and the world of open source.
-
-I believe in clean code, thoughtful design and learning by building.
-
-### What I'm working with
-
-![Android](https://img.shields.io/badge/Android-AOSP-D6EFEA?style=flat&logo=android&logoColor=176b6f) ![Linux](https://img.shields.io/badge/Linux-FDF9ED?style=flat&logo=linux&logoColor=252525) ![Java](https://img.shields.io/badge/Java-FFE6A6?style=flat&logo=openjdk&logoColor=252525) ![C++](https://img.shields.io/badge/C%2B%2B-D6EFEA?style=flat&logo=cplusplus&logoColor=176b6f) ![Rust](https://img.shields.io/badge/Rust-FDF9ED?style=flat&logo=rust&logoColor=252525) ![Python](https://img.shields.io/badge/Python-FFE6A6?style=flat&logo=python&logoColor=252525) ![React](https://img.shields.io/badge/React-D6EFEA?style=flat&logo=react&logoColor=176b6f) ![Git](https://img.shields.io/badge/Git-FDF9ED?style=flat&logo=git&logoColor=252525)
-
-### Selected work
-
-**[Nothing Camera](https://github.com/sameer745288/android_vendor_nothing_camera)** — vendor integration for the Nothing Phone (3a) and (3a) Pro.
-
-**[BiTGApps integration](https://github.com/sameer745288/android_vendor_bitgapps)** — unofficial ARM64 Android build-time integration tooling.
-
-**Realme GT Neo 3** — [device tree](https://github.com/sameer745288/android_device_realme_lisaa) and [kernel source](https://github.com/sameer745288/android_kernel_lisaa-kernel) (forks).
-
-### A little progress every day
-
-<p align="center"><img src="./assets/generated/stats.svg" width="440" alt="Public GitHub metrics and languages" /></p>
+<p><img src="./assets/theme/h-log.svg" width="100%" alt="A little progress every day" /></p>
+<p align="center">
+  <img src="./assets/generated/stats.svg" width="400" alt="Public GitHub numbers" />
+  <img src="./assets/generated/languages.svg" width="400" alt="Languages in my public projects" />
+</p>
 <p align="center"><img src="./assets/generated/snake.svg" width="100%" alt="Animated GitHub contributions" /></p>
-<p align="center"><sub>Public data · <a href="https://github.com/sameer745288/sameer745288/actions">Updated daily</a> · Language bytes, not proficiency</sub></p>
+<p align="center"><sub>Public data · <a href="https://github.com/sameer745288/sameer745288/actions">Updated daily</a> </sub></p>
 
-<p align="center"><img src="./assets/sam-release.webp" width="150" alt="SAM celebrating a project release" /></p>
-<p align="center"><sub>Always learning. Always building.</sub></p>
+<p><img src="./assets/theme/footer.svg" width="100%" alt="Let's build something" /></p>
